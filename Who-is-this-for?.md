@@ -1,4 +1,4 @@
-The goal of this project is to cover a range of Users
+The goal of this project is to cover a range of Users, those are roughly defined below. Any tutorials that go into this resource should fulfill the needs of one of these users.
 
 ### User 1 - New PhD Student
 Supervisor has told them to go get a load of solar image data and find something interesting with it. They're likely to be looking to perform a specific task, that they've been told to do by a supervisor or similar project leader.
